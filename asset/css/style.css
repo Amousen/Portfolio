@@ -230,6 +230,10 @@ main h4{
 .cards{
     margin: 12px auto;
 }
+.skill-card h4{
+    font-size: 1.2em;
+    font-weight: 600;
+}
 @media (max-width: 480px) {
     .m-title{
         width: 100%;
@@ -244,6 +248,10 @@ main h4{
     .cards{
         width: 90%;
         margin: 12px auto;
+    }
+    .skill-card{
+        width: 80%;
+        margin: auto;
     }
     
 }
